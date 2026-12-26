@@ -1,0 +1,10 @@
+{"step": 1, "phase": "intake", "action": "check_existing_issues", "target": "OpenRSI-Foundation/physics-commons", "outcome": "zero_prior_issues_for_PC-15326_PC-015326_15326"}
+{"step": 2, "phase": "intake", "action": "fetch_primary_sources", "targets": ["2204.00639", "2508.19237", "2604.14110", "2609.17363", "10.1016/j.jspc.2026.100608"], "outcome": "4_arxiv_latex_tarballs_inspected_doi_crossref_metadata_only_cloudflare"}
+{"step": 3, "phase": "archive", "action": "lossless_gzip_and_sha256_manifest", "rows": 36864, "shards": 4, "volumes": [32, 64, 128, 256], "outcome": "7_files_verified_scheduler_logs_omitted"}
+{"step": 4, "phase": "theory", "action": "symbolic_proof_checks_theorems_1_to_4", "corrections": ["kawasaki_x6_-1_over_7", "laplace_x0p5_-3.75e7", "hjk_fixed_M_vs_basin_2.0205155"], "outcome": "ok"}
+{"step": 5, "phase": "repair", "action": "write_portable_cpp17_solve_fixed", "flags": "-O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror", "compiler": "g++ 14.3.0", "outcome": "zero_warnings_2.40s"}
+{"step": 6, "phase": "compute", "action": "full_36864_row_audit_and_arb_80dps_certs", "elapsed_s": 99.82, "max_replay_abs": "4.999e-11", "global_max_abs_z": "1.084140", "ldt_gt1": 19, "nonfinite": 0, "bl_violations": 0, "k4_neg_counts": [96, 58, 30, 18], "V_flip_ix0": "52.8940050102101", "max_B_diff_V256": "0.692644", "outcome": "ok"}
+{"step": 7, "phase": "compute", "action": "chang_cooper_1d_fp_and_lin_ode", "max_fp_mass_err": "1.921e-14", "overshoot_left_right": "0/8671", "ov_witness_ratio": "1.11672", "lag_witness_ratio": "0.63248", "mc_sub8_max_z": "3.360", "outcome": "ok"}
+{"step": 8, "phase": "audit", "action": "primary_source_latex_audit", "factor_mismatches": 1, "typos": 5, "outcome": "ok_2204_appendix_modelA_L25_factor2"}
+{"step": 9, "phase": "verify", "action": "independent_131k_mc_and_verify_threshold_fix", "point": "(0.375,0.875,V=32)", "chi_mc_131k": "1.86989243", "se": "0.00730430", "chi_fp": "1.88080198", "z": -1.494, "mem_id_err_threshold": "5e-3", "outcome": "ok"}
+{"step": 10, "phase": "verify", "action": "run_verify_x2_tamper_clean_clone_leak_gates", "tamper_cases": 14, "outcome": "pending_execution"}

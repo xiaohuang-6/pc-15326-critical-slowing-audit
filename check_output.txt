@@ -1,0 +1,8 @@
+[1/7] Archive manifest & SHA-256 integrity: PASS (7 archive files + solve_fixed.cpp.gz)
+[2/7] ISO C++17 build (-O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror): PASS
+[3/7] Archived 4-shard schema, finiteness, parameters & symmetry (36,864 rows): PASS
+[4/7] Theorem 1 (strong convexity, Arb FSS, inner flip, V_flip, Binder, BL): PASS
+[5/7] Theorem 2 (EM bias/basin, full t=0 bit-replay, MC vs FP cross-check): PASS
+[6/7] Theorem 3 (tau_eff, lin_ode memory identity, FP overshoot/lag witnesses): PASS
+[7/7] Theorem 4 (Kawasaki, Stirling, scaling, primary-source metadata) & summary.json: PASS
+SUMMARY_JSON: {"archived_global_max_abs_z": "1.084140", "archived_global_max_lam_dt": "1.151766", "archived_ldt_gt1": 19, "archived_max_replay_abs": "4.999e-11", "archived_nonfinite": 0, "archived_rows": 36864, "archived_trajectories": 18874368, "claim_type": "partial_result", "problem": "PC-015326", "thm1_all96_lap_k4_pos": true, "thm1_bl_violations": 0, "thm1_k4_neg_V32_V64_V128_V256": "96,58,30,18", "thm1_max_B_raw_minus_cen_V256": "0.692644", "thm1_max_arb_vs_arch_chi": "4.173e-11", "thm1_u2_min": "1/50", "thm1_u4_star_0": "0.270520128258", "thm1_vflip_ix0": "52.894005", "thm1_x_flip_inner_minus": "0.496443373973", "thm2_bessel_bias_pct": "-0.1953", "thm2_em_basin_z": "2.0205155", "thm2_global_resid_mean": "+0.00077", "thm2_global_resid_std": "0.06374", "thm2_max_k4_cancel_abs": "4.004e-16", "thm2_mc_sub8_vs_fp_max_z": "3.360", "thm3_lag_witness_ratio": "0.63248", "thm3_max_fp_mass_err": "1.921e-14", "thm3_max_mem_id_err": "3.468e-03", "thm3_max_tau_diff": "4.299e-03", "thm3_ov_witness_ratio": "1.11672", "thm3_overshoot_fp_left_right": "0/8671", "thm4_lit_factor_mismatches": 1, "thm4_lit_typos": 5}

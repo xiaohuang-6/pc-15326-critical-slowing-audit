@@ -1,0 +1,77 @@
+{
+  "id": "PC-015326",
+  "no": 15326,
+  "title": "Dynamical prediction of critical proton cumulants in the Beam Energy Scan",
+  "summary": "How does critical slowing down near a conjectured quark-matter critical point change predicted proton-number fluctuations versus collision energy in heavy-ion collisions?",
+  "statement": "In relativistic heavy-ion collisions across the RHIC Beam Energy Scan (BES), searches for a conjectured 3D-Ising-class critical endpoint of Quantum Chromodynamics (QCD) at nonzero baryon chemical potential measure the collision-energy dependence of event-by-event proton multiplicity fluctuations, specifically the normalized second-, third-, and fourth-order proton factorial cumulants within experimental rapidity and transverse-momentum acceptance. Current end-to-end predictions using a 3D-Ising-mapped critical QCD equation of state and maximum-entropy freeze-out assume that hydrodynamic conserved-density fluctuations remain in local thermodynamic equilibrium up to the particlization hypersurface, neglecting critical slowing down as the relaxation time of the critical slow mode grows near the critical point. Construct and implement a dynamical heavy-ion collision framework that evolves out-of-equilibrium Gaussian and non-Gaussian critical hydrodynamic fluctuations (up to fourth-order connected correlators of conserved energy, momentum, and charge densities) from realistic initial collision states through (3+1)-dimensional expansion of a baryon-rich fireball, and couples the resulting freeze-out density correlators to maximum-entropy particlization (with experimental kinematic cuts and conservation constraints) to quantitatively predict the beam-energy dependence of the second through fourth proton factorial cumulants.",
+  "field": "nuclear",
+  "sub": "nucleon-structure",
+  "also": [
+    "high_energy",
+    "fluid_dynamics",
+    "statistical"
+  ],
+  "tags": [
+    "QCD critical point",
+    "Beam Energy Scan",
+    "proton factorial cumulants",
+    "fluctuating relativistic hydrodynamics",
+    "critical slowing down",
+    "maximum-entropy freeze-out",
+    "non-Gaussian correlators"
+  ],
+  "type": "computational_prediction",
+  "status": "open",
+  "recently_solved": false,
+  "year": 2022,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-12-13",
+  "sources": [
+    {
+      "title": "Freezing Out Fluctuations in Hydro+ Near the QCD Critical Point",
+      "venue": "Phys. Rev. D",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2204.00639",
+      "role": "posed"
+    },
+    {
+      "title": "QCD critical point: Theoretical constraints and modeling of fluctuation observables",
+      "venue": "Journal of subatomic particles and cosmology.",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jspc.2026.100608",
+      "role": "posed"
+    },
+    {
+      "title": "Freezing Out Fluctuations in Hydro+ Near the QCD Critical Point",
+      "venue": "Phys. Rev. D",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2204.00639",
+      "role": "progress"
+    },
+    {
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.14110",
+      "role": "progress"
+    },
+    {
+      "venue": "Journal of Subatomic Particles and Cosmology",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.17363",
+      "role": "restated as open"
+    }
+  ],
+  "verification": "expert",
+  "settled": [
+    {
+      "text": "Derives deterministic confluent evolution equations for non-Gaussian three-point relativistic hydrodynamic correlators, leaving four-point equations and heavy-ion simulation implementation open.",
+      "url": "https://arxiv.org/abs/2604.14110",
+      "locator": "Sec. 1, Introduction"
+    },
+    {
+      "text": "Computes proton factorial cumulants up to fourth order via maximum-entropy freeze-out under the rapid local-equilibration approximation without critical slowing down.",
+      "url": "https://arxiv.org/abs/2508.19237",
+      "locator": ""
+    }
+  ]
+}

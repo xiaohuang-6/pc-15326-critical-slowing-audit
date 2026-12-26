@@ -1,0 +1,61 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 844,
+      "sha256": "20b6ba8d2a4b14db428b843de17c644563196ac888d02d85f32dc532441112df"
+    },
+    "problem.json": {
+      "bytes": 3970,
+      "sha256": "a3d9a762a9851552df269c045940d9b35f468bbaa2afa1806ed5940b0104ee69"
+    },
+    "results_0.json.gz": {
+      "V": 32,
+      "bytes": 127274,
+      "raw_bytes": 1203083,
+      "raw_sha256": "822851007a60ee820d7dab00d2a5a717e036a2b11cf3306863362089340ab5bc",
+      "rows": 9216,
+      "sha256": "ccb6ffd4f426487ba15140db4c0867b155cb187c5168824839e9a4ff5aa3c5dc"
+    },
+    "results_1.json.gz": {
+      "V": 64,
+      "bytes": 127459,
+      "raw_bytes": 1201230,
+      "raw_sha256": "b5a7ce88205a599eaeea39d0a5d1d96d17b18254dcfe63510790b59a0fb6282c",
+      "rows": 9216,
+      "sha256": "6577ac3e1ab9a601dd93c90bd72bfc02426b93ea3a4cd6dae672415b73e78b1c"
+    },
+    "results_2.json.gz": {
+      "V": 128,
+      "bytes": 127154,
+      "raw_bytes": 1200767,
+      "raw_sha256": "c3e62b28885cd1beb7c2b37ad447e6e36732ac585d0b92cca86f851b0de20cd5",
+      "rows": 9216,
+      "sha256": "519dfd5d9adc1e27a597ece880265853150a25bb5f042b39f850d0625b84a124"
+    },
+    "results_3.json.gz": {
+      "V": 256,
+      "bytes": 127171,
+      "raw_bytes": 1199619,
+      "raw_sha256": "6a98383982a72faefb7976c16b93327a2ba7725f07201152309215556ee7a087",
+      "rows": 9216,
+      "sha256": "0bcaf8b43224b2acc9b3926370db5563122e8f64f90ed534ed9739c5c9bc9b6d"
+    },
+    "solve.cpp": {
+      "bytes": 2628,
+      "sha256": "6d77fb3206ddf968890fa99f1f8fefff0b156981defed77dd4adabeee240349e"
+    }
+  },
+  "grid_N": 96,
+  "omitted_files": "run.sbatch and raw Slurm logs omitted to avoid publishing cluster paths/account metadata",
+  "pc": "PC-015326",
+  "shards": 4,
+  "solve_fixed_gz_sha256": "33dad1b4418001566f75041a7c64b0a5a3862029aefc3dd5709e99896c45dba5",
+  "solve_fixed_sha256": "bb31758c65b00be9c12adcd7b36a4be616c59848881dcecbc17c009f2a6b7753",
+  "total_rows": 36864,
+  "volumes": [
+    32,
+    64,
+    128,
+    256
+  ]
+}
